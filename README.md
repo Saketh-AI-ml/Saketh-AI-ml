@@ -1,4 +1,4 @@
-<!--
+
 =====================================================================
   GITHUB PROFILE README — Saketh Reddy Aluguvelli
   How to use:
@@ -91,13 +91,19 @@ I'm passionate about becoming an **AI/ML Engineer** who builds intelligent syste
 <tr>
 <td width="33%">
 
-**📊 Sales Data Analysis**
+**📊 Customer segementation by using the clusters**
 
-Analyzed sales data to uncover trends and patterns using Python's data science stack.
+Perform Exploratory Data Analysis (EDA)
+Understand customer demographics and purchasing behavior
+Select relevant features for clustering
+Determine the optimal number of clusters using the Elbow Method
+Build a K-Means Clustering model
+Visualize customer segments
+Generate business insights and marketing recommendations
 
 `NumPy` `Pandas` `Matplotlib` `Seaborn`
 
-[🔗 View Repo](https://github.com/Saketh-AI-ml/Sales-Data-Analysis.git)
+[🔗 View Repo]-(https://github.com/Saketh-AI-ml/OIBSIP2.git)
 
 </td>
 <td width="33%">
@@ -113,13 +119,12 @@ Explored Netflix's content dataset to visualize trends across genres, ratings, a
 </td>
 <td width="33%">
 
-**🍽️ Zomato Restaurant Data Analysis**
+**🍽️ Retail sales data analysis**
 
-Performed exploratory data analysis on restaurant data to derive insights on cuisines, ratings, and pricing.
-
+The retail sales analysis provides valuable insights into customer demographics, sales trends, and product performance. The analysis shows that the 46–60 age group is the dominant customer segment, while the customer base is almost equally divided between male and female customers. By focusing on high-performing product categories, maintaining adequate inventory, and implementing targeted marketing strategies, the company can improve customer satisfaction and maximize revenue. Continuous monitoring of sales trends and customer behavior will support better business decision-making and long-term growth.
 `NumPy` `Pandas` `Matplotlib` `Seaborn`
 
-[🔗 View Repo](https://github.com/Saketh-AI-ml/Zomato-restaurant-data-analysis.git)
+[🔗 View Repo](https://github.com/Saketh-AI-ml/OIBSIP.git)
 
 </td>
 </tr>
