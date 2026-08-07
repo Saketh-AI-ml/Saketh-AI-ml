@@ -1,14 +1,4 @@
 
-=====================================================================
-  GITHUB PROFILE README — Saketh Reddy Aluguvelli
-  How to use:
-  1. This file goes in a repo named EXACTLY your GitHub username:
-     Saketh-AI-ml/Saketh-AI-ml  (create this repo if it doesn't exist)
-  2. Rename this file to README.md and place it at the repo root.
-  3. Update the sections marked with <!-- UPDATE --> as your journey grows.
-=====================================================================
--->
-
 <div align="center">
 
 <!-- UPDATE: change words/colors here anytime at https://readme-typing-svg.demolab.com -->
